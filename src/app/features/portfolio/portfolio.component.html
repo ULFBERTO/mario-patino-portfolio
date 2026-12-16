@@ -1,0 +1,1030 @@
+﻿<div>
+  <!-- Micro barra superior -->
+  <div class="border-b border-line bg-surface">
+    <div
+      class="mx-auto flex min-h-10 max-w-[1500px] flex-wrap items-center justify-between gap-x-6 gap-y-1 px-5 py-2 font-mono text-[10px] uppercase tracking-[0.14em] text-muted md:px-8"
+    >
+      <div class="flex items-center gap-4">
+        <span class="text-ink">MARIO PATIÑO / PORTAFOLIO DE SERVICIOS</span>
+        <span class="hidden 2xl:inline">ESTRATEGIA · AUTOMATIZACIÓN · IA APLICADA · SOFTWARE A MEDIDA</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <span class="hidden sm:inline">BOGOTÁ, COLOMBIA · {{ site.timezone }}</span>
+        <span class="inline-flex items-center gap-1.5">
+          <span class="h-1.5 w-1.5 rounded-full bg-positive"></span>
+          <span class="hidden sm:inline">Disponible para proyectos</span>
+          <span class="sm:hidden">Disponible</span>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section id="inicio" class="grid-field relative scroll-mt-16 overflow-hidden border-b border-line">
+    <div
+      class="mx-auto grid max-w-[1500px] grid-cols-1 xl:grid-cols-[minmax(0,1.25fr)_minmax(0,0.75fr)]"
+    >
+      <div class="relative border-line px-5 py-10 sm:px-8 md:py-14 xl:border-r">
+        <div class="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
+          <span class="text-ink">+</span>
+          Consultoría en automatización e IA aplicada
+          <span class="h-px w-10 bg-line-strong"></span>
+        </div>
+
+        <h1 class="editorial-title mt-7 text-[clamp(2.5rem,6.4vw,6rem)] text-ink">
+          Menos operación.<br />
+          Más control.<br />
+          <span class="text-faint">IA que sí sirve.</span>
+        </h1>
+
+        <p class="mt-7 max-w-xl text-[16px] leading-relaxed text-muted">
+          Automatizo procesos, implemento inteligencia artificial aplicada y construyo plataformas
+          y CRM a medida para empresas que quieren operar con menos esfuerzo y decidir con
+          información confiable.
+        </p>
+
+        <div class="mt-8 flex flex-wrap items-center gap-2.5">
+          <a href="#contacto" class="btn btn-primary btn-lg">
+            Cuéntame tu reto
+            <app-icon name="arrow-right" [size]="16" />
+          </a>
+          <a href="#servicios" class="btn btn-outline btn-lg">
+            Ver servicios
+          </a>
+        </div>
+
+        <div
+          class="mt-10 grid grid-cols-2 gap-x-6 gap-y-5 border-t border-line-strong pt-6 sm:grid-cols-4"
+        >
+          @for (metric of heroMetrics; track metric.label) {
+            <div class="min-w-0">
+              <p class="label-mono">{{ metric.label }}</p>
+              <p class="mt-1.5 truncate text-[14.5px] font-medium text-ink">{{ metric.value }}</p>
+              <p class="mt-1 font-mono text-[10px] uppercase leading-snug tracking-[0.08em] text-faint">
+                {{ metric.hint }}
+              </p>
+            </div>
+          }
+        </div>
+      </div>
+
+      <!-- Figura editorial -->
+      <div class="relative flex min-h-[480px] flex-col justify-between overflow-hidden p-5 sm:p-7">
+        <div class="dot-field pointer-events-none absolute inset-0 opacity-40"></div>
+
+        <div class="relative z-10 flex items-start justify-between gap-4">
+          <div>
+            <p class="label-mono">Modelo de trabajo</p>
+            <p class="mt-1.5 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">
+              Estrategia · Diseño · Implementación
+            </p>
+          </div>
+          <span
+            class="inline-flex items-center gap-1.5 rounded-[2px] border border-positive/25 bg-positive-soft px-2 py-1 font-mono text-[9px] uppercase tracking-[0.1em] text-positive"
+          >
+            <span class="h-1 w-1 rounded-full bg-current"></span>
+            Disponible
+          </span>
+        </div>
+
+        <div class="relative z-10 my-8 flex flex-1 items-center justify-center">
+          <div
+            class="relative h-60 w-60 sm:h-72 sm:w-72"
+            style="animation: drift 10s ease-in-out infinite"
+          >
+            <div class="iridescent blob absolute inset-0 border border-ink/80"></div>
+            <div class="blob absolute inset-7 border border-ink/25 mix-blend-multiply"></div>
+            <div class="blob absolute inset-14 border border-white/40"></div>
+
+            <span
+              class="absolute -left-2 top-4 font-mono text-[10px] uppercase tracking-[0.14em] text-ink sm:-left-6 sm:top-10"
+            >
+              Procesos
+            </span>
+            <span
+              class="absolute -right-1 top-16 font-mono text-[10px] uppercase tracking-[0.14em] text-ink sm:-right-6 sm:top-20"
+            >
+              Datos
+            </span>
+            <span
+              class="absolute -right-3 bottom-12 rotate-90 font-mono text-[10px] uppercase tracking-[0.14em] text-ink sm:-right-3"
+            >
+              IA aplicada
+            </span>
+            <span
+              class="absolute -left-1 bottom-7 font-mono text-[10px] uppercase tracking-[0.14em] text-ink sm:-left-3 sm:bottom-10"
+            >
+              Personas
+            </span>
+
+            <span class="absolute -left-3 top-1/2 h-2 w-2 border border-ink bg-paper"></span>
+            <span class="absolute -right-1 bottom-6 h-2 w-2 border border-ink bg-paper"></span>
+            <span class="absolute -top-3 left-1/2 h-2 w-2 border border-ink bg-paper"></span>
+          </div>
+        </div>
+
+        <div class="relative z-10 grid grid-cols-3 border-t border-line-strong">
+          <div class="py-3 pr-3">
+            <p class="label-mono">B2B</p>
+            <p class="mt-1.5 text-[12.5px] font-medium leading-snug text-ink">Portales y CRM</p>
+          </div>
+          <div class="border-l border-line px-3 py-3">
+            <p class="label-mono">B2C</p>
+            <p class="mt-1.5 text-[12.5px] font-medium leading-snug text-ink">
+              Atención y autoservicio
+            </p>
+          </div>
+          <div class="border-l border-line pl-3 py-3">
+            <p class="label-mono">Procesos internos</p>
+            <p class="mt-1.5 text-[12.5px] font-medium leading-snug text-ink">
+              Documentos y datos
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Banda de sectores -->
+  <div class="border-b border-line bg-surface">
+    <div
+      class="mx-auto flex max-w-[1500px] flex-wrap items-center gap-x-7 gap-y-2 px-5 py-4 sm:px-8"
+    >
+      <span class="label-mono text-ink">Experiencia comprobada en</span>
+      @for (sector of heroSectors; track sector) {
+        <span
+          class="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.1em] text-graphite"
+        >
+          <span class="text-faint">+</span>{{ sector }}
+        </span>
+      }
+    </div>
+  </div>
+
+  <!-- 01 PROBLEMAS -->
+  <section id="problemas" appReveal class="scroll-mt-16 border-b border-line">
+    <div class="mx-auto max-w-[1500px]">
+      <div
+        class="flex flex-col gap-6 border-b border-line px-5 py-9 sm:px-8 md:flex-row md:items-end md:justify-between md:py-12"
+      >
+        <div class="max-w-3xl">
+          <p class="label-mono">01 / Problemas</p>
+          <h2 class="editorial-title mt-4 text-[clamp(2.1rem,4.4vw,3.6rem)] text-ink">
+            Problemas que cuestan tiempo y dinero.
+          </h2>
+        </div>
+        <p class="max-w-md text-[15px] leading-relaxed text-muted md:pb-1">
+          Estas son las señales más comunes en empresas que crecen más rápido que sus procesos. Si
+          tu operación vive alguna, hay una forma clara de resolverla.
+        </p>
+      </div>
+
+      <div class="grid gap-px bg-line sm:grid-cols-2 xl:grid-cols-3">
+        @for (problem of problems; track problem.index) {
+          <article class="group flex flex-col bg-paper p-6 transition-colors hover:bg-surface md:p-8">
+            <div class="flex items-start justify-between gap-4">
+              <span class="label-mono">Problema {{ problem.index }}</span>
+              <span
+                class="flex h-10 w-10 items-center justify-center border border-line bg-raised text-muted transition-colors group-hover:border-ink group-hover:text-ink"
+              >
+                <app-icon [name]="problem.icon" [size]="18" />
+              </span>
+            </div>
+
+            <h3 class="mt-7 max-w-[22ch] text-[20px] font-semibold leading-snug tracking-[-0.025em] text-ink">
+              {{ problem.title }}
+            </h3>
+            <p class="mt-3 text-[14.5px] leading-relaxed text-muted">{{ problem.pain }}</p>
+
+            <div class="mt-auto pt-7">
+              <div class="border-t border-line pt-4">
+                <p class="label-mono">Cómo se resuelve</p>
+                <a
+                  [href]="'#' + problem.serviceId"
+                  class="link-underline mt-2 inline-flex items-center gap-1.5 text-[14px] font-medium text-ink"
+                >
+                  {{ problem.solution }}
+                  <app-icon name="arrow-right" [size]="13" />
+                </a>
+              </div>
+            </div>
+          </article>
+        }
+      </div>
+
+      <!-- ¿Es para tu empresa? -->
+      <div class="border-t border-line bg-surface px-5 py-8 sm:px-8 md:py-10">
+        <div class="grid gap-6 lg:grid-cols-[260px_minmax(0,1fr)] lg:gap-10">
+          <div>
+            <p class="label-mono">Antes de empezar</p>
+            <h3 class="mt-2 text-[22px] font-semibold tracking-[-0.03em] text-ink">
+              ¿Es para tu empresa?
+            </h3>
+            <p class="mt-2 text-[14px] leading-relaxed text-muted">
+              Trabajo mejor con empresas que quieren resolver un problema real y medir el
+              resultado.
+            </p>
+          </div>
+
+          <div class="grid gap-px border border-line bg-line md:grid-cols-2">
+            <div class="bg-paper p-5 sm:p-6">
+              <p class="label-mono flex items-center gap-2 text-positive">
+                <app-icon name="check-circle" [size]="15" />
+                Tiene sentido si...
+              </p>
+              <ul class="mt-4 space-y-3">
+                @for (item of fitYes; track item) {
+                  <li class="flex items-start gap-2.5 text-[14px] leading-relaxed text-graphite">
+                    <app-icon name="check" [size]="15" class="mt-0.5 shrink-0 text-positive" />
+                    <span>{{ item }}</span>
+                  </li>
+                }
+              </ul>
+            </div>
+
+            <div class="bg-paper p-5 sm:p-6">
+              <p class="label-mono flex items-center gap-2">
+                <app-icon name="close" [size]="14" />
+                Probablemente no es el momento si...
+              </p>
+              <ul class="mt-4 space-y-3">
+                @for (item of fitNo; track item) {
+                  <li class="flex items-start gap-2.5 text-[14px] leading-relaxed text-muted">
+                    <app-icon name="close" [size]="14" class="mt-1 shrink-0 text-faint" />
+                    <span>{{ item }}</span>
+                  </li>
+                }
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 SERVICIOS -->
+  <section id="servicios" appReveal class="scroll-mt-16 border-b border-line">
+    <div class="mx-auto max-w-[1500px]">
+      <div
+        class="flex flex-col gap-6 border-b border-line px-5 py-9 sm:px-8 md:flex-row md:items-end md:justify-between md:py-12"
+      >
+        <div class="max-w-3xl">
+          <p class="label-mono">02 / Servicios</p>
+          <h2 class="editorial-title mt-4 text-[clamp(2.1rem,4.4vw,3.6rem)] text-ink">
+            Qué puedo hacer por tu empresa.
+          </h2>
+        </div>
+        <p class="max-w-md text-[15px] leading-relaxed text-muted md:pb-1">
+          Servicios que combinan estrategia, diseño e implementación. Sin teoría: soluciones
+          funcionando en tu operación y métricas para comprobarlo.
+        </p>
+      </div>
+
+      <!-- Ámbitos -->
+      <div class="grid gap-px border-b border-line bg-line sm:grid-cols-3">
+        @for (scope of scopes; track scope.code) {
+          <div class="bg-surface p-6 md:p-7">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[12px] font-medium uppercase tracking-[0.14em] text-ink">
+                {{ scope.code }}
+              </span>
+              <span class="h-1.5 w-1.5 bg-accent"></span>
+            </div>
+            <h3 class="mt-3 text-xl font-semibold tracking-[-0.02em] text-ink">
+              {{ scope.title }}
+            </h3>
+            <p class="mt-2 text-[14px] leading-relaxed text-muted">{{ scope.description }}</p>
+          </div>
+        }
+      </div>
+
+      <!-- Servicios -->
+      <div class="grid gap-px bg-line lg:grid-cols-2">
+        @for (service of services; track service.id) {
+          <article [id]="service.id" class="flex scroll-mt-24 flex-col bg-paper p-6 md:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <span class="inline-flex items-center gap-3">
+                <span
+                  class="flex h-9 w-9 items-center justify-center border border-line bg-raised text-muted"
+                >
+                  <app-icon [name]="service.icon" [size]="17" />
+                </span>
+                <span class="label-mono">Servicio {{ service.index }}</span>
+              </span>
+              <div class="flex flex-wrap gap-1.5">
+                @for (tag of service.tags; track tag) {
+                  <app-badge [label]="tag" variant="outline" />
+                }
+              </div>
+            </div>
+
+            <h3 class="mt-6 text-[26px] font-semibold leading-tight tracking-[-0.035em] text-ink">
+              {{ service.title }}
+            </h3>
+            <p class="mt-3 max-w-2xl text-[15px] leading-relaxed text-muted">
+              {{ service.description }}
+            </p>
+
+            <div class="mt-6">
+              <p class="label-mono">Qué incluye</p>
+              <ul class="mt-3 space-y-2.5">
+                @for (item of service.includes; track item) {
+                  <li class="flex items-start gap-2.5 text-[14px] leading-relaxed text-graphite">
+                    <app-icon name="check" [size]="15" class="mt-1 text-positive" />
+                    <span>{{ item }}</span>
+                  </li>
+                }
+              </ul>
+            </div>
+
+            <div class="mt-7 border-l-2 border-accent pl-4">
+              <p class="label-mono">Resultado esperado</p>
+              <p class="mt-1.5 text-[14.5px] font-medium leading-relaxed text-ink">
+                {{ service.outcome }}
+              </p>
+            </div>
+
+            <div class="mt-auto pt-7">
+              <a
+                href="#contacto"
+                (click)="requestService(service.interest, $event)"
+                class="link-underline inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.1em] text-ink"
+              >
+                Quiero resolver esto
+                <app-icon name="arrow-right" [size]="13" />
+              </a>
+            </div>
+          </article>
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 PROCESO -->
+  <section id="proceso" appReveal class="scroll-mt-16 border-b border-line">
+    <div class="mx-auto max-w-[1500px]">
+      <div
+        class="flex flex-col gap-6 border-b border-line px-5 py-9 sm:px-8 md:flex-row md:items-end md:justify-between md:py-12"
+      >
+        <div class="max-w-3xl">
+          <p class="label-mono">03 / Proceso</p>
+          <h2 class="editorial-title mt-4 text-[clamp(2.1rem,4.4vw,3.6rem)] text-ink">
+            De la idea al resultado, en cuatro etapas.
+          </h2>
+        </div>
+        <p class="max-w-md text-[15px] leading-relaxed text-muted md:pb-1">
+          Un método claro, sin cajas negras: sabes qué se hace, qué recibes y cómo se mide en cada
+          momento.
+        </p>
+      </div>
+
+      <div class="grid gap-px bg-line sm:grid-cols-2 xl:grid-cols-4">
+        @for (step of processSteps; track step.index) {
+          <div class="flex flex-col bg-paper p-6 md:p-7">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-3xl font-medium tracking-[-0.05em] text-ink">
+                {{ step.index }}
+              </span>
+              <span class="barcode h-3 w-10 text-line-strong" aria-hidden="true"></span>
+            </div>
+            <h3 class="mt-6 text-xl font-semibold tracking-[-0.02em] text-ink">
+              {{ step.title }}
+            </h3>
+            <p class="mt-2.5 text-[14.5px] leading-relaxed text-muted">{{ step.description }}</p>
+            <div class="mt-auto pt-6">
+              <div class="border-t border-line pt-4">
+                <p class="label-mono">Entregable</p>
+                <p class="mt-1.5 text-[13.5px] font-medium leading-snug text-graphite">
+                  {{ step.deliverable }}
+                </p>
+              </div>
+            </div>
+          </div>
+        }
+      </div>
+
+      <div
+        class="border-t border-line bg-surface px-5 py-4 font-mono text-[10px] uppercase tracking-[0.12em] text-muted sm:px-8"
+      >
+        Entregas cortas &nbsp;·&nbsp; Comunicación directa &nbsp;·&nbsp; Criterios de éxito acordados
+        desde el inicio
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 PAQUETES -->
+  <section id="paquetes" appReveal class="scroll-mt-16 border-b border-line">
+    <div class="mx-auto max-w-[1500px]">
+      <div
+        class="flex flex-col gap-6 border-b border-line px-5 py-9 sm:px-8 md:flex-row md:items-end md:justify-between md:py-12"
+      >
+        <div class="max-w-3xl">
+          <p class="label-mono">04 / Formatos de trabajo</p>
+          <h2 class="editorial-title mt-4 text-[clamp(2.1rem,4.4vw,3.6rem)] text-ink">
+            Tres formas de trabajar juntos.
+          </h2>
+        </div>
+        <p class="max-w-md text-[15px] leading-relaxed text-muted md:pb-1">
+          Elige el punto de partida según tu momento. Cada propuesta se ajusta al alcance y a los
+          objetivos de tu empresa.
+        </p>
+      </div>
+
+      <div class="grid gap-px bg-line lg:grid-cols-3">
+        @for (pkg of packages; track pkg.index) {
+          @if (pkg.featured) {
+            <article
+              class="relative flex flex-col overflow-hidden bg-ink p-7 text-paper md:p-8"
+            >
+              <div
+                class="iridescent blob pointer-events-none absolute -right-14 -top-16 h-44 w-44 border border-paper/20 opacity-70"
+              ></div>
+
+              <div class="relative flex flex-wrap items-center gap-3">
+                <span class="font-mono text-[11px] tracking-[0.12em] text-paper/75">
+                  {{ pkg.index }} / {{ pkg.ref }}
+                </span>
+                <span
+                  class="inline-flex items-center gap-1.5 rounded-[2px] border border-paper/30 px-2.5 py-1 font-mono text-[9px] uppercase tracking-[0.1em] text-paper"
+                >
+                  <span class="h-1 w-1 rounded-full bg-paper"></span>
+                  Proyecto integral
+                </span>
+              </div>
+
+              <h3 class="relative mt-7 text-[26px] font-semibold leading-tight tracking-[-0.03em]">
+                {{ pkg.title }}
+              </h3>
+              <p class="relative mt-2.5 text-[14.5px] leading-relaxed text-paper/80">
+                {{ pkg.forWho }}
+              </p>
+
+              <p class="relative mt-6 font-mono text-[10.5px] uppercase tracking-[0.12em] text-paper/70">
+                Incluye
+              </p>
+              <ul class="relative mt-3 space-y-2.5">
+                @for (item of pkg.includes; track item) {
+                  <li class="flex items-start gap-2.5 text-[14px] leading-relaxed text-paper/90">
+                    <app-icon name="check" [size]="15" class="mt-1 text-paper" />
+                    <span>{{ item }}</span>
+                  </li>
+                }
+              </ul>
+
+              <div class="relative mt-7 border-t border-paper/20 pt-5">
+                <p class="font-mono text-[10.5px] uppercase tracking-[0.12em] text-paper/70">
+                  Ideal si...
+                </p>
+                <p class="mt-1.5 text-[13.5px] leading-relaxed text-paper/85">{{ pkg.ideal }}</p>
+              </div>
+
+              <div class="relative mt-auto pt-8">
+                <a href="#contacto" class="btn btn-light h-12 w-full text-[14px]">
+                  {{ pkg.cta }}
+                  <app-icon name="arrow-right" [size]="15" />
+                </a>
+              </div>
+            </article>
+          } @else {
+            <article class="flex flex-col bg-paper p-7 md:p-8">
+              <div class="flex items-center justify-between gap-3">
+                <span class="font-mono text-[11px] tracking-[0.12em] text-muted">
+                  {{ pkg.index }} / {{ pkg.ref }}
+                </span>
+                <span
+                  class="flex h-9 w-9 items-center justify-center border border-line bg-raised text-muted"
+                >
+                  <app-icon [name]="pkg.index === '01' ? 'search' : 'refresh'" [size]="16" />
+                </span>
+              </div>
+
+              <h3 class="mt-7 text-[26px] font-semibold leading-tight tracking-[-0.03em] text-ink">
+                {{ pkg.title }}
+              </h3>
+              <p class="mt-2.5 text-[14.5px] leading-relaxed text-muted">{{ pkg.forWho }}</p>
+
+              <p class="mt-6 font-mono text-[10.5px] uppercase tracking-[0.12em] text-muted">
+                Incluye
+              </p>
+              <ul class="mt-3 space-y-2.5">
+                @for (item of pkg.includes; track item) {
+                  <li class="flex items-start gap-2.5 text-[14px] leading-relaxed text-graphite">
+                    <app-icon name="check" [size]="15" class="mt-1 text-positive" />
+                    <span>{{ item }}</span>
+                  </li>
+                }
+              </ul>
+
+              <div class="mt-7 border-t border-line pt-5">
+                <p class="label-mono">Ideal si...</p>
+                <p class="mt-1.5 text-[13.5px] leading-relaxed text-muted">{{ pkg.ideal }}</p>
+              </div>
+
+              <div class="mt-auto pt-8">
+                <a href="#contacto" class="btn btn-outline h-12 w-full text-[14px]">
+                  {{ pkg.cta }}
+                  <app-icon name="arrow-right" [size]="15" />
+                </a>
+              </div>
+            </article>
+          }
+        }
+      </div>
+
+      <div
+        class="border-t border-line bg-surface px-5 py-4 font-mono text-[10px] uppercase tracking-[0.12em] text-muted sm:px-8"
+      >
+        Propuestas a medida &nbsp;·&nbsp; Sin precios genéricos &nbsp;·&nbsp; Entregables y criterios
+        de éxito claros desde el inicio
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 EXPERIENCIA -->
+  <section id="experiencia" appReveal class="scroll-mt-16 border-b border-line">
+    <div class="mx-auto grid max-w-[1500px] grid-cols-1 xl:grid-cols-[minmax(0,1fr)_400px]">
+      <div class="min-w-0 border-line xl:border-r">
+        <div class="border-b border-line px-5 py-9 sm:px-8 md:py-12">
+          <div class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+            <div class="max-w-3xl">
+              <p class="label-mono">05 / Experiencia</p>
+              <h2 class="editorial-title mt-4 text-[clamp(2.1rem,4.4vw,3.6rem)] text-ink">
+                Experiencia en entornos exigentes.
+              </h2>
+            </div>
+            <p class="max-w-md text-[15px] leading-relaxed text-muted md:pb-1">
+              Más de cinco años construyendo soluciones para banca, seguros y gestión documental,
+              con foco en continuidad, seguridad y resultados medibles.
+            </p>
+          </div>
+        </div>
+
+        <!-- Indicadores -->
+        <div class="grid grid-cols-2 gap-px border-b border-line bg-line md:grid-cols-4">
+          <div class="bg-paper p-5">
+            <p class="label-mono">Experiencia</p>
+            <p class="mt-2.5 font-mono text-3xl font-medium tracking-[-0.05em] text-ink">+5 años</p>
+            <p class="mt-1.5 font-mono text-[10px] uppercase tracking-[0.08em] text-faint">
+              software empresarial
+            </p>
+          </div>
+          <div class="bg-paper p-5">
+            <p class="label-mono">Impacto</p>
+            <p class="mt-2.5 font-mono text-3xl font-medium tracking-[-0.05em] text-ink">-70%</p>
+            <p class="mt-1.5 font-mono text-[10px] uppercase tracking-[0.08em] text-faint">
+              intervención manual
+            </p>
+          </div>
+          <div class="bg-paper p-5">
+            <p class="label-mono">Continuidad</p>
+            <p class="mt-2.5 font-mono text-3xl font-medium tracking-[-0.05em] text-ink">0</p>
+            <p class="mt-1.5 font-mono text-[10px] uppercase tracking-[0.08em] text-faint">
+              incidentes críticos
+            </p>
+          </div>
+          <div class="bg-paper p-5">
+            <p class="label-mono">Liderazgo</p>
+            <p class="mt-2.5 font-mono text-2xl font-medium tracking-[-0.04em] text-ink">
+              Líder técnico
+            </p>
+            <p class="mt-1.5 font-mono text-[10px] uppercase tracking-[0.08em] text-faint">
+              equipos y migraciones
+            </p>
+          </div>
+        </div>
+
+        <!-- Sectores -->
+        <div>
+          @for (item of experience; track item.index) {
+            <article
+              class="grid gap-5 border-b border-line px-5 py-7 last:border-b-0 sm:px-8 md:grid-cols-[230px_minmax(0,1fr)]"
+            >
+              <div>
+                <div class="flex items-center gap-2.5">
+                  <span
+                    class="flex h-9 w-9 shrink-0 items-center justify-center border border-line bg-raised text-muted"
+                  >
+                    <app-icon [name]="item.icon" [size]="16" />
+                  </span>
+                  <span class="label-mono">Sector {{ item.index }}</span>
+                </div>
+                <h3 class="mt-3 text-[19px] font-semibold leading-tight tracking-[-0.02em] text-ink">
+                  {{ item.sector }}
+                </h3>
+                <div class="mt-3 flex flex-wrap gap-1.5">
+                  @for (tag of item.tags; track tag) {
+                    <app-badge [label]="tag" variant="neutral" />
+                  }
+                </div>
+              </div>
+              <p class="text-[15px] leading-relaxed text-graphite">{{ item.description }}</p>
+            </article>
+          }
+        </div>
+
+        <!-- Casos breves -->
+        <div class="border-t border-line px-5 py-8 sm:px-8 md:py-10">
+          <p class="label-mono">Casos breves</p>
+          <h3 class="mt-2 text-[24px] font-semibold tracking-[-0.03em] text-ink">
+            Reto, solución y resultado.
+          </h3>
+
+          <div class="mt-6 grid gap-px border border-line bg-line lg:grid-cols-3">
+            @for (item of cases; track item.index) {
+              <article class="flex flex-col bg-paper p-5 sm:p-6">
+                <span class="label-mono">Caso {{ item.index }} / {{ item.sector }}</span>
+                <h4 class="mt-3 text-[18px] font-semibold leading-snug tracking-[-0.02em] text-ink">
+                  {{ item.title }}
+                </h4>
+                <dl class="mt-4 space-y-3 text-[14px] leading-relaxed">
+                  <div>
+                    <dt class="label-mono text-[10px]">Reto</dt>
+                    <dd class="mt-1 text-muted">{{ item.challenge }}</dd>
+                  </div>
+                  <div>
+                    <dt class="label-mono text-[10px]">Solución</dt>
+                    <dd class="mt-1 text-muted">{{ item.solution }}</dd>
+                  </div>
+                  <div class="border-l-2 border-accent pl-3">
+                    <dt class="label-mono text-[10px] text-ink">Resultado</dt>
+                    <dd class="mt-1 font-medium text-ink">{{ item.result }}</dd>
+                  </div>
+                </dl>
+              </article>
+            }
+          </div>
+        </div>
+      </div>
+
+      <!-- Aside -->
+      <aside class="border-t border-line xl:border-t-0">
+        <div class="xl:sticky xl:top-16">
+          <div class="border-b border-line p-5 sm:p-8">
+            <p class="label-mono">Cómo trabajo</p>
+            <h2 class="mt-2 text-[26px] font-semibold leading-tight tracking-[-0.035em] text-ink">
+              Principios que guían cada proyecto.
+            </h2>
+
+            <div class="mt-5">
+              @for (principle of principles; track principle.title) {
+                <div
+                  class="flex items-start gap-3 border-b border-line py-4 first:pt-0 last:border-b-0 last:pb-0"
+                >
+                  <span
+                    class="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center border border-line bg-raised text-muted"
+                  >
+                    <app-icon [name]="principle.icon" [size]="15" />
+                  </span>
+                  <div>
+                    <p class="text-[14.5px] font-medium leading-snug text-ink">
+                      {{ principle.title }}
+                    </p>
+                    <p class="mt-1 text-[13.5px] leading-relaxed text-muted">
+                      {{ principle.description }}
+                    </p>
+                  </div>
+                </div>
+              }
+            </div>
+          </div>
+
+          <div class="p-5 sm:p-8">
+            <div class="relative overflow-hidden bg-ink p-6 text-paper">
+              <div
+                class="iridescent blob absolute -right-10 -top-12 h-32 w-32 border border-paper/20 opacity-80"
+              ></div>
+              <p class="relative font-mono text-[10px] uppercase tracking-[0.14em] text-paper/75">
+                Siguiente paso
+              </p>
+              <p class="relative mt-3 text-[26px] font-semibold leading-tight tracking-[-0.03em]">
+                ¿Tienes un proceso en mente?
+              </p>
+              <p class="relative mt-2 max-w-[30ch] text-[13.5px] leading-relaxed text-paper/80">
+                Conversemos sobre tu operación y te digo con honestidad si puedo ayudarte.
+              </p>
+              <a href="#contacto" class="btn btn-light relative mt-6 h-11 px-5 text-[13px]">
+                Hablemos de tu reto
+                <app-icon name="arrow-right" [size]="14" />
+              </a>
+            </div>
+
+            <p class="mt-4 text-center font-mono text-[9px] uppercase tracking-[0.16em] text-faint">
+              Respuesta directa · Sin compromiso
+            </p>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 06 SOBRE MÍ -->
+  <section id="sobre-mi" appReveal class="scroll-mt-16 border-b border-line">
+    <div class="mx-auto max-w-[1500px]">
+      <div
+        class="flex flex-col gap-6 border-b border-line px-5 py-9 sm:px-8 md:flex-row md:items-end md:justify-between md:py-12"
+      >
+        <div class="max-w-3xl">
+          <p class="label-mono">06 / Sobre mí</p>
+          <h2 class="editorial-title mt-4 text-[clamp(2.1rem,4.4vw,3.6rem)] text-ink">
+            Detrás del portafolio.
+          </h2>
+        </div>
+        <p class="max-w-md text-[15px] leading-relaxed text-muted md:pb-1">
+          Ingeniería de software con criterio de negocio. Trabajo contigo de cerca, desde la
+          primera conversación hasta que la solución está funcionando y tu equipo sabe operarla.
+        </p>
+      </div>
+
+      <div class="grid gap-px bg-line lg:grid-cols-[minmax(0,1.35fr)_minmax(0,0.65fr)]">
+        <!-- Bio -->
+        <div class="bg-paper p-6 sm:p-8 md:p-10">
+          <p class="max-w-3xl text-[clamp(1.35rem,2vw,1.75rem)] font-medium leading-snug tracking-[-0.025em] text-ink">
+            Soy Mario Alejandro Patiño Ortiz, ingeniero de software con más de 5 años construyendo
+            plataformas y soluciones para empresas de sectores regulados.
+          </p>
+          <p class="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
+            He liderado equipos, migraciones críticas y proyectos de IA aplicada que llegaron a
+            producción. Hoy ayudo a empresas a convertir procesos manuales y sistemas dispersos en
+            operaciones más rápidas, seguras y medibles.
+          </p>
+          <p class="mt-3 max-w-2xl text-[15px] leading-relaxed text-muted">
+            Trabajo con foco en el negocio: primero entiendo el problema y el retorno esperado;
+            después elijo la tecnología. Me gusta dejar capacidades instaladas en los equipos, no
+            dependencias.
+          </p>
+
+          <div class="mt-8 grid gap-px border border-line bg-line sm:grid-cols-2">
+            @for (highlight of aboutHighlights; track highlight.index) {
+              <div class="bg-surface p-5">
+                <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-faint">
+                  {{ highlight.index }}
+                </span>
+                <h3 class="mt-2 text-[15.5px] font-semibold leading-snug tracking-[-0.015em] text-ink">
+                  {{ highlight.title }}
+                </h3>
+                <p class="mt-1.5 text-[13.5px] leading-relaxed text-muted">
+                  {{ highlight.description }}
+                </p>
+              </div>
+            }
+          </div>
+
+          <div class="mt-8">
+            <p class="label-mono">Formación</p>
+            <div class="mt-3 grid gap-px border border-line bg-line sm:grid-cols-3">
+              @for (item of education; track item.title) {
+                <div class="bg-paper p-4">
+                  <p class="text-[14.5px] font-medium leading-snug text-ink">{{ item.title }}</p>
+                  <p class="mt-1 text-[13.5px] text-muted">{{ item.institution }}</p>
+                  <p class="mt-2 font-mono text-[10px] uppercase tracking-[0.08em] text-faint">
+                    {{ item.period }}
+                  </p>
+                </div>
+              }
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta de perfil -->
+        <div class="relative flex flex-col overflow-hidden bg-ink p-6 text-paper sm:p-8 md:p-10">
+          <div
+            class="iridescent blob pointer-events-none absolute -right-16 -top-24 h-52 w-52 border border-paper/20 opacity-50"
+          ></div>
+
+          <div class="relative flex items-center justify-between">
+            <span class="font-mono text-[10px] uppercase tracking-[0.14em] text-paper/70">
+              Perfil profesional
+            </span>
+            <span
+              class="inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.1em] text-paper/85"
+            >
+              <span class="h-1.5 w-1.5 rounded-full bg-positive"></span>
+              Activo
+            </span>
+          </div>
+
+          <div
+            class="relative mt-10 flex h-36 w-36 items-center justify-center border border-paper/25 font-mono text-6xl font-medium tracking-[-0.06em] text-paper"
+          >
+            {{ site.initials }}
+            <span class="absolute -right-1.5 -top-1.5 h-2.5 w-2.5 bg-accent"></span>
+          </div>
+
+          <div class="relative mt-8">
+            <h3 class="text-2xl font-semibold leading-tight tracking-[-0.02em]">
+              {{ site.fullName }}
+            </h3>
+            <p class="mt-2 text-[14px] leading-relaxed text-paper/80">
+              Consultor en automatización e IA aplicada · Desarrollo de software a medida
+            </p>
+            <p
+              class="mt-3 inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.1em] text-paper/75"
+            >
+              <app-icon name="map-pin" [size]="14" />
+              {{ site.location }} · {{ site.timezone }}
+            </p>
+          </div>
+
+          <div class="relative mt-8 border-t border-paper/15 pt-5">
+            <dl class="space-y-3">
+              <div class="flex items-center justify-between gap-4">
+                <dt class="font-mono text-[10px] uppercase tracking-[0.12em] text-paper/70">
+                  Disponibilidad
+                </dt>
+                <dd class="text-[13.5px] font-medium text-paper">Nuevos proyectos</dd>
+              </div>
+              <div class="flex items-center justify-between gap-4">
+                <dt class="font-mono text-[10px] uppercase tracking-[0.12em] text-paper/70">
+                  Modalidad
+                </dt>
+                <dd class="text-[13.5px] font-medium text-paper">Remoto o híbrido</dd>
+              </div>
+              <div class="flex items-center justify-between gap-4">
+                <dt class="font-mono text-[10px] uppercase tracking-[0.12em] text-paper/70">
+                  Idioma
+                </dt>
+                <dd class="text-[13.5px] font-medium text-paper">Español</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="relative mt-auto space-y-2 pt-9">
+            <a
+              [href]="'mailto:' + site.email"
+              class="flex items-center justify-between gap-3 border border-paper/25 px-4 py-3 text-[13px] text-paper transition-colors hover:border-paper/60"
+            >
+              <span class="inline-flex min-w-0 items-center gap-2.5">
+                <app-icon name="mail" [size]="15" class="shrink-0 text-paper/75" />
+                <span class="truncate">{{ site.email }}</span>
+              </span>
+              <app-icon name="arrow-up-right" [size]="13" class="shrink-0 text-paper/70" />
+            </a>
+            <a
+              [href]="site.whatsappUrl"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex items-center justify-between gap-3 border border-paper/25 px-4 py-3 text-[13px] text-paper transition-colors hover:border-paper/60"
+            >
+              <span class="inline-flex items-center gap-2.5">
+                <app-icon name="message" [size]="15" class="text-paper/75" />
+                {{ site.phoneDisplay }}
+              </span>
+              <app-icon name="arrow-up-right" [size]="13" class="text-paper/70" />
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Detalle técnico (plegable) -->
+      <div class="border-t border-line bg-surface px-5 py-8 sm:px-8 md:py-10">
+        <div class="grid gap-6 lg:grid-cols-[320px_minmax(0,1fr)] lg:gap-10">
+          <div>
+            <p class="label-mono">Para tu equipo de TI</p>
+            <h3 class="mt-2 text-xl font-semibold tracking-[-0.02em] text-ink">
+              ¿Quieres ver el detalle técnico?
+            </h3>
+            <p class="mt-2 text-[13.5px] leading-relaxed text-muted">
+              El resto del portafolio está escrito en lenguaje de negocio, a propósito. Aquí está
+              el stack con el que trabajo día a día, por si tu equipo técnico quiere revisarlo.
+            </p>
+          </div>
+
+          <details class="group self-start border border-line bg-paper">
+            <summary
+              class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-[14.5px] font-medium text-ink [&::-webkit-details-marker]:hidden"
+            >
+              Ver tecnologías y detalle técnico
+              <span
+                class="flex h-7 w-7 shrink-0 items-center justify-center border border-line bg-raised text-muted transition-transform duration-200 group-open:rotate-180"
+              >
+                <app-icon name="chevron-down" [size]="14" />
+              </span>
+            </summary>
+            <div class="grid gap-px border-t border-line bg-line sm:grid-cols-2">
+              @for (group of stack; track group.label) {
+                <div class="bg-paper p-4 sm:p-5">
+                  <p class="label-mono text-[10px]">{{ group.label }}</p>
+                  <p class="mt-2 font-mono text-[11.5px] leading-relaxed text-graphite">
+                    {{ group.items }}
+                  </p>
+                </div>
+              }
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 PREGUNTAS FRECUENTES -->
+  <app-faq />
+
+  <!-- 08 CONTACTO -->
+  <app-contact />
+
+  <!-- FOOTER -->
+  <footer class="bg-surface">
+    <div class="mx-auto max-w-[1500px] px-5 py-12 sm:px-8">
+      <div
+        class="grid gap-10 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,0.8fr)_minmax(0,0.9fr)]"
+      >
+        <div>
+          <a href="#inicio" class="inline-flex items-center gap-2.5" aria-label="Volver al inicio">
+            <span
+              class="relative flex h-8 w-8 items-center justify-center bg-ink font-mono text-[10px] font-medium tracking-[0.04em] text-paper"
+            >
+              {{ site.initials }}
+              <span class="absolute -right-1 -top-1 h-1.5 w-1.5 bg-accent"></span>
+            </span>
+            <span class="flex flex-col">
+              <span class="font-mono text-[12px] font-medium leading-none tracking-[0.16em] text-ink">
+                MARIO PATIÑO
+              </span>
+              <span
+                class="mt-1 font-mono text-[9px] uppercase leading-none tracking-[0.16em] text-faint"
+              >
+                Automatización · IA aplicada
+              </span>
+            </span>
+          </a>
+          <p class="mt-5 max-w-sm text-[14.5px] leading-relaxed text-muted">
+            Automatización, IA aplicada y software a medida para empresas que quieren operar con
+            menos fricción y decidir con información confiable.
+          </p>
+          <p class="mt-4 inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.12em] text-muted">
+            <span class="h-1.5 w-1.5 rounded-full bg-positive"></span>
+            Disponible para nuevos proyectos
+          </p>
+        </div>
+
+        <div>
+          <p class="label-mono">Navegación</p>
+          <ul class="mt-4 grid grid-cols-2 gap-x-4 gap-y-2.5 text-[14.5px] text-graphite lg:grid-cols-1">
+            <li><a href="#problemas" class="link-underline">Problemas</a></li>
+            <li><a href="#servicios" class="link-underline">Servicios</a></li>
+            <li><a href="#proceso" class="link-underline">Proceso</a></li>
+            <li><a href="#paquetes" class="link-underline">Formatos de trabajo</a></li>
+            <li><a href="#experiencia" class="link-underline">Experiencia</a></li>
+            <li><a href="#sobre-mi" class="link-underline">Sobre mí</a></li>
+            <li><a href="#preguntas" class="link-underline">Preguntas frecuentes</a></li>
+            <li><a href="#contacto" class="link-underline">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="label-mono">Contacto</p>
+          <ul class="mt-4 space-y-2.5 text-[14.5px] text-graphite">
+            <li>
+              <a
+                [href]="'mailto:' + site.email"
+                class="link-underline inline-flex items-center gap-2 break-all"
+              >
+                <app-icon name="mail" [size]="14" class="shrink-0 text-muted" />
+                {{ site.email }}
+              </a>
+            </li>
+            <li>
+              <a
+                [href]="site.whatsappUrl"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="link-underline inline-flex items-center gap-2"
+              >
+                <app-icon name="message" [size]="14" class="shrink-0 text-muted" />
+                {{ site.phoneDisplay }}
+              </a>
+            </li>
+            <li>
+              <a
+                [href]="site.linkedinUrl"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="link-underline inline-flex items-center gap-2"
+              >
+                <app-icon name="linkedin" [size]="14" class="shrink-0 text-muted" />
+                LinkedIn
+              </a>
+            </li>
+            <li class="flex items-center gap-2 text-muted">
+              <app-icon name="map-pin" [size]="14" class="shrink-0" />
+              {{ site.location }}
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-line">
+      <div
+        class="mx-auto flex max-w-[1500px] flex-col gap-2 px-5 py-4 font-mono text-[10px] uppercase tracking-[0.1em] text-faint sm:flex-row sm:items-center sm:justify-between md:px-8"
+      >
+        <span>© {{ site.year }} {{ site.brand }} · Automatización e IA aplicada</span>
+        <span class="hidden md:inline">Bogotá, Colombia · Sitio sin cookies ni rastreadores</span>
+        <a href="#inicio" class="inline-flex items-center gap-1.5 text-muted hover:text-ink">
+          Volver arriba
+          <app-icon name="chevron-up" [size]="12" />
+        </a>
+      </div>
+    </div>
+  </footer>
+</div>
